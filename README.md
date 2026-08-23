@@ -2,7 +2,7 @@
 
 > Paste any text and see it rewritten in six different tones side by side.
 
-**[Live demo](https://su-toneshift.vercel.app)**
+**[Live demo](https://toneshift-mlx.vercel.app)**
 
 The same message needs a different voice depending on who reads it — a Slack note, a client email, and a LinkedIn post are not interchangeable. ToneShift sends your text through a single Groq completion that returns all six rewrites at once as structured JSON: Professional & Corporate, Casual & Friendly, Academic & Scholarly, Persuasive & Sales, Empathetic & Supportive, and Gen-Z & Internet. Each rewrite is instructed to preserve the original meaning and stay roughly the same length as the input.
 
@@ -31,4 +31,4 @@ Requires `GROQ_API_KEY` in `.env.local` (see `.env.example`).
 
 ---
 
-Part of a series of 91 small web apps. [Browse them all](https://su-slopmachine.vercel.app).
+Part of a series of 91 small web apps. [Browse them all](https://lorenzoylosada.vercel.app).
